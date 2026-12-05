@@ -1,5 +1,11 @@
 # Superteam Earn submission draft — Long Tail (paste-ready)
 
+**Superseded 2026-12-05: the canonical paste-ready draft now lives in the
+main repo, [cosante/memetrader](https://github.com/cosante/memetrader)'s
+own `SUBMISSION-DRAFT.md`.** This file is kept for history; the real trade
+numbers below are still accurate and sourced from this repo's own
+`stats/real-trade-history.md`.
+
 ## Project name
 
 memetrader

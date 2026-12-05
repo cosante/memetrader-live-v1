@@ -1,10 +1,17 @@
-# memetrader
+# memetrader-live-v1
 
-**memetrader is a real, live, autonomous Solana meme-coin trading bot,
-currently running with real money.** This repository is the real signal
-and risk logic behind it, a real tested integration with CoinGecko's
-Onchain DEX & Pools API, and the bot's real trade history — not a demo,
-not a toy, not a backtest dressed up as a product.
+**This repo is live-v1 — the real signal/risk logic that produced the
+trade history below.** The hackathon's main submission is the Rust engine
+rebuild of this same logic, 43 crates with a backtest harness, dashboard
+and MCP server: **[cosante/memetrader](https://github.com/cosante/memetrader)**.
+This repo stays published because it's the one that actually traded —
+the Rust repo does not claim this trade history as its own.
+
+**memetrader-live-v1 is a real, live, autonomous Solana meme-coin trading
+bot, currently running with real money.** This repository is the real
+signal and risk logic behind it, a real tested integration with
+CoinGecko's Onchain DEX & Pools API, and the bot's real trade history —
+not a demo, not a toy, not a backtest dressed up as a product.
 
 Built for Superteam Earn's **Long Tail** hackathon (CoinGecko API +
 Superteam, Dec 1-15 2026). Submitted under `@cosante`.
