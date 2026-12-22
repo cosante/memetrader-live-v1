@@ -1,9 +1,14 @@
 {
   "walletPublicAddress": "Hg5wCc2RCuYNS21inM7zyqk89buyms4b76wTNcqGw1mH",
-  "source": "~/.padre-bot/bot.log and ~/.padre-bot/trades.log, read 2026-12-03",
+  "source": "~/.padre-bot/bot.log and ~/.padre-bot/trades.log, first read 2026-12-03, re-pulled live 2026-12-22",
   "firstRunUtc": "2026-11-11T22:41:23.323Z",
+  "lastTradeUtc": "2026-12-06T16:18:50.649Z",
+  "dormantSince": "2026-12-06T16:18:52Z",
+  "dormantReason": "cash 0.0620 SOL settled below CFG.floorTotalSol 0.0700 SOL; FLOOR hit logged on every scan cycle since",
   "liveBalanceSolAt2026-12-03": 0.10911175,
+  "liveBalanceSolAt2026-12-22T16:11Z": 0.061963874,
   "solUsdPriceAt2026-12-03T08:11:50Z": 66.9,
+  "solUsdPriceAt2026-12-22T16:11Z": 57.37,
   "closedTradesWithLoggedRatio": [
     { "symbol": "Max", "dateUtc": "2026-11-12", "exitReason": "STOP", "ratio": 0.64, "solOut": 0.0351, "entryBasis": "implied" },
     { "symbol": "mihao", "dateUtc": "2026-11-12", "exitReason": "STOP", "ratio": 0.69, "solOut": 0.0346, "entryBasis": "implied" },
@@ -18,24 +23,41 @@
     { "symbol": "cleudia", "dateUtc": "2026-12-01", "exitReason": "STOP_AUTO", "ratio": 0.70, "solOut": 0.0349, "solIn": 0.05, "entryBasis": "confirmed" },
     { "symbol": "RIPBUFFET", "dateUtc": "2026-12-01", "exitReason": "STOP_AUTO", "ratio": 0.43, "solOut": 0.0214, "solIn": 0.05, "entryBasis": "confirmed" },
     { "symbol": "q/acc", "dateUtc": "2026-12-03", "exitReason": "STOP_AUTO", "ratio": 0.69, "solOut": 0.0172, "solIn": 0.025, "entryBasis": "confirmed_halved_1_insider_net" },
-    { "symbol": "QEPE", "dateUtc": "2026-12-03", "exitReason": "EXIT_RUG_AUTO", "ratio": null, "solOut": 0.0244, "solIn": 0.025, "entryBasis": "confirmed_halved_1_insider_net" }
+    { "symbol": "QEPE", "dateUtc": "2026-12-03", "exitReason": "EXIT_RUG_AUTO", "ratio": null, "solOut": 0.0244, "solIn": 0.025, "entryBasis": "confirmed_halved_1_insider_net" },
+    { "symbol": "P=U55Y", "dateUtc": "2026-12-05", "exitReason": "TPSMALL_AUTO", "ratio": 1.16, "solOut": 0.0578, "solIn": 0.05, "entryBasis": "confirmed" },
+    { "symbol": "Blip", "dateUtc": "2026-12-06", "exitReason": "STOP_AUTO", "ratio": 0.66, "solOut": 0.0320, "solIn": 0.05, "entryBasis": "confirmed" },
+    { "symbol": "QROLL", "dateUtc": "2026-12-06", "exitReason": "STOP_AUTO", "ratio": 0.65, "solOut": 0.0326, "solIn": 0.05, "entryBasis": "confirmed" }
   ],
   "closedWithNoLoggedRatio": ["SNACC", "NIO", "FOOD_second_position"],
-  "winRateAllScoredTrades": { "wins": 2, "losses": 12, "total": 14, "winRatePct": 14.3 },
-  "confirmedAutoTradesNetSol": -0.0354,
-  "confirmedAutoTradesWinLoss": { "wins": 2, "losses": 4, "total": 6, "winRatePct": 33.3 },
+  "winRateAllScoredTrades": { "wins": 3, "losses": 14, "total": 17, "winRatePct": 17.6 },
+  "confirmedAutoTradesNetSol": -0.0630,
+  "confirmedAutoTradesWinLoss": { "wins": 3, "losses": 6, "total": 9, "winRatePct": 33.3 },
   "updatedAt2026-12-04": {
     "note": "rows q/acc and QEPE added — bot kept trading after this file was first written 2026-12-03",
     "liveBalanceSolReadOnlyRpc": 0.097607577,
     "readAtUtc": "2026-12-03T22:08Z"
   },
+  "updatedAt2026-12-22": {
+    "note": "rows P=U55Y, Blip, QROLL added (all 3 were already closed by 2026-12-06 — re-pulled live from bot.log, nothing new has traded since). Every AUTO-BUY the bot has ever placed (9 of 9) is now in this file.",
+    "liveBalanceSolReadOnlyRpc": 0.061963874,
+    "readAtUtc": "2026-12-22T16:11Z",
+    "lastTradeUtc": "2026-12-06T16:18:50.649Z",
+    "floorHitCountLast14Days": {
+      "2026-12-09": 53, "2026-12-10": 103, "2026-12-11": 82, "2026-12-12": 182,
+      "2026-12-13": 239, "2026-12-14": 258, "2026-12-15": 254, "2026-12-16": 269,
+      "2026-12-17": 57, "2026-12-18": 203, "2026-12-19": 121, "2026-12-20": 287,
+      "2026-12-21": 202, "2026-12-22_partial_through_16:02Z": 103
+    }
+  },
   "safetyGateActivity": {
-    "scanCycles": 1773,
-    "skipRug": 123,
-    "skipSafety": 60,
+    "scanCycles": 2403,
+    "skipRug": 165,
+    "skipSafety": 111,
     "skipAuto": 4,
-    "skipX": 2,
-    "skipAth": 2,
-    "skipSerial": 0
+    "skipX": 25,
+    "skipAth": 5,
+    "skipSerial": 0,
+    "autoBuysTotalEver": 9,
+    "readAtUtc": "2026-12-22T16:11Z"
   }
 }

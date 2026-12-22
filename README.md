@@ -44,12 +44,15 @@ Superteam, Dec 1-15 2026). Submitted under `@cosante`.
   been fully automatic, since before AUTO mode existed, specifically to
   protect capital without needing a human awake at 3am.
 - **This is not a toy.** See [`stats/real-trade-history.md`](./stats/real-trade-history.md)
-  for the bot's complete, real trade history, pulled directly from its own
-  logs: 14 scored closed trades, 2 real wins, 12 real losses, 14.3% win
-  rate, and a real net loss of 0.0354 SOL on the 6 trades where both entry
-  and exit are independently confirmed. **Nothing in that file is
-  invented, rounded favorably, or backtested — it's what actually
-  happened to real money.**
+  for the bot's complete, real trade history, re-pulled live 2026-12-22
+  directly from its own logs: 17 scored closed trades, 3 real wins, 14
+  real losses, 17.6% win rate, and a real net loss of 0.0630 SOL on all 9
+  AUTO-mode trades it has ever placed, every one independently confirmed.
+  **The bot has placed zero new trades since 2026-12-06** — its own
+  cash-floor gate has refused every candidate for 16 straight days because
+  cash settled below the gate's own minimum, a real finding documented in
+  the same file. **Nothing in that file is invented, rounded favorably, or
+  backtested — it's what actually happened to real money.**
 
 ## Why the live bot's own source isn't pasted into this repo verbatim
 
@@ -83,9 +86,10 @@ network (not just mocks), and it backs two real signals:
 1. **ATH-distance gate** (`src/athGate.ts`): is the current price a
    genuine new high, stuck in a "late zone" just under an old high, or a
    "dead runner" whose high is old and far above the current price? This
-   is a real, live gate in the production bot — it has fired twice in
+   is a real, live gate in the production bot — it has fired 5 times in
    production as `SKIP-ATH` since it shipped (see
-   [`stats/safety-gate-activity.md`](./stats/safety-gate-activity.md)).
+   [`stats/safety-gate-activity.md`](./stats/safety-gate-activity.md),
+   re-pulled 2026-12-22).
 2. **Trending-pools discovery** (`getTrendingPools`): the same call the
    live bot's "runner" path uses to find tokens that are already running,
    not just fresh launches — a launch-only scanner is structurally blind
@@ -98,7 +102,7 @@ response shape — no mocks, no fixtures, see
 
 ## What's real vs. simulated — stated plainly
 
-- **Real**: the live bot's uptime, its wallet, its 14 closed trades and
+- **Real**: the live bot's uptime, its wallet, its 17 closed trades and
   their exact ratios/SOL amounts, every safety-check threshold in this
   repo, the GeckoTerminal integration and its live test.
 - **Not in this repo, by design**: the wallet keypair, the actual trade

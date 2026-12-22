@@ -13,9 +13,15 @@ memetrader
 ## One-line description
 
 A real, live, autonomous Solana meme-coin trading bot (running since
-Nov 11 on real money) — its real risk-gated signal stack, a tested direct
-integration with CoinGecko's Onchain DEX & Pools API, and its honest,
-unfiltered real trade history (14 trades, 2 wins, 12 losses).
+Nov 11 on real money, now dormant since Dec 6 — its own cash-floor gate
+has refused every candidate for 16 straight days) — its real risk-gated
+signal stack, a tested direct integration with CoinGecko's Onchain DEX &
+Pools API, and its honest, unfiltered real trade history (17 trades, 3
+wins, 14 losses, re-pulled 2026-12-22).
+
+**Note: this hackathon already closed 2026-12-15 and both entries were
+submitted that day (see `plans/memetrader.md`) — the numbers below are
+kept current for the record, not for a pending submission.**
 
 ## Track: Trading (primary)
 
@@ -47,8 +53,9 @@ rule engine "AI" when judges are specifically checking for that.
   and zero trade-execution path (see the README's "why the live bot's own
   source isn't pasted in verbatim" section).
 - **No backtest is presented as a live result anywhere in this
-  submission.** The 14.3% real win rate and the real -0.0354 SOL net on
-  the 6 fully-confirmed trades are reported as-is, not smoothed over.
+  submission.** The 17.6% real win rate and the real -0.0630 SOL net on
+  all 9 fully-confirmed AUTO-mode trades (re-pulled 2026-12-22) are
+  reported as-is, not smoothed over.
 
 ## Team members' X handles
 
@@ -83,10 +90,15 @@ trades taken, also as it stood at recording time). Ends on the repo URL.
 
 **Numbers have moved since recording, honestly, not favorably**: the bot
 kept trading in the background and closed 2 more real round trips after
-the video was recorded (both losses — q/acc and QEPE). The live,
-up-to-date totals as of 2026-12-04 are **14 scored closed trades, 2 wins,
-12 losses (14.3%)**, net **-0.0354 SOL** across 6 fully-confirmed
-AUTO-mode trades, and **191 real rejections** — see
-`stats/real-trade-history.md` and `stats/safety-gate-activity.md` for the
-current figures. The video is not re-recorded for every new trade; it
-stands as a real, unedited capture of the bot at that moment.
+the video was recorded (both losses — q/acc and QEPE), then 3 more by
+2026-12-06 (P=U55Y won, Blip and QROLL lost), then went fully dormant.
+The live, up-to-date totals as of **2026-12-22** are **17 scored closed
+trades, 3 wins, 14 losses (17.6%)**, net **-0.0630 SOL** across all 9
+AUTO-mode trades the bot has ever placed, and **310 real rejections**
+against **2,403 scan cycles** — see `stats/real-trade-history.md` and
+`stats/safety-gate-activity.md` for the current figures. **The bot has
+not traded since 2026-12-06**: cash settled below its own `floorTotalSol`
+gate and has stayed there for 16 days (full daily `FLOOR hit` count in
+`stats/real-trade-history.md`). The video is not re-recorded for every
+new trade; it stands as a real, unedited capture of the bot at that
+moment.
